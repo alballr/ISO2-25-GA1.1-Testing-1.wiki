@@ -55,9 +55,9 @@ Priority levels:
 
 | change                                | Type | Priority | Reason |
 |---------------------------------------|:----:|:--------:|--------|
-| PackageDeclaration (no package)      |  Perfective   |    1     | Class is in the default package. Using a named package improves structure.|
+| PackageDeclaration (no package)      |  Perfective   |    2     | Class is in the default package. Using a named package improves structure.|
 | DesignForExtension                   |  Preventive   |    1     | Variables, methods and classes not declared final or protected for future extension |
-| HiddenField                          |  Preventive   |    2     | Can cause confusion and subtle bugs; worth cleaning for maintainability. |
+| HiddenField                          |  Preventive   |    1     | Can cause confusion and subtle bugs; worth cleaning for maintainability. |
 | NeedBraces / LeftCurly               |  Preventive   |    2     | Fixing this improves readability and prevents errors when adding new statements. |
 | LawOfDemeter (method chaining)       |  Perfective   |    2     | Refactoring reduces dependencies and eases future changes. |
 | MagicNumber                          |  Perfective  |    3     | Many hard-coded numeric literals (e.g. 28, 29, 30, 31). Replacing them with named constants improves understanding and avoids duplicated logic. |
