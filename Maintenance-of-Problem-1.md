@@ -51,3 +51,18 @@ Priority levels:
 * **2 (Medium):** Structural and maintainability issues
 * **3 (Low):** Cosmetic and style improvements
 * **- (Not executed ): Not taken into account for maintenance plan
+# 4. Feasibility Analysis
+
+| change                                | Type | Priority | Reason |
+|---------------------------------------|:----:|:--------:|--------|
+| PackageDeclaration (no package)      |  Perfective   |    1     | Class is in the default package. Using a named package improves structure.|
+| DesignForExtension                   |  Preventive   |    1     | Variables, methods and classes not declared final or protected for future extension |
+| HiddenField                          |  Preventive   |    2     | Can cause confusion and subtle bugs; worth cleaning for maintainability. |
+| NeedBraces / LeftCurly               |  Preventive   |    2     | Fixing this improves readability and prevents errors when adding new statements. |
+| LawOfDemeter (method chaining)       |  Perfective   |    2     | Refactoring reduces dependencies and eases future changes. |
+| MagicNumber                          |  Perfective  |    3     | Many hard-coded numeric literals (e.g. 28, 29, 30, 31). Replacing them with named constants improves understanding and avoids duplicated logic. |
+| Javadocs (package/variable/method)   |  Perfective   |    3     | Missing Javadoc for package, fields and methods. Adding documentation helps future maintenance but is not critical for correctness. |
+| Whitespace / Tabs / Trailing spaces  |  Perfective   |    3     | Violations of `WhitespaceAfter`, `WhitespaceAround`, `FileTabCharacter`, `RegexpSingleline`, `NewlineAtEndOfFile`. Pure formatting issues; affect style and readability only. |
+| LineLength                           |  Perfective   |    3     | Some lines exceed the recommended length. Breaking them improves readability in reviews and on smaller screens. |
+| ShortVariableName                    |  Perfective   |    3     | Variables like `y` are not descriptive. Renaming them improves code clarity but has no functional impact. |
+
