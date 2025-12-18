@@ -24,7 +24,8 @@ The checkstyle report states these kinds of issues in the MyDate.java
 - Immutability / final usage: Fields and parameters that never change could be declared final.
 
 - Code style / readability: 
---if statements without curly braces.
+
+// - if statements without curly braces.
 
 Very short variable names (like y) that aren’t descriptive.
 
