@@ -20,10 +20,10 @@ In the PMD analysis we can observe the following violations in the class MyDate.
 The checkstyle report states these kinds of issues in the MyDate.java
 
 **Packaging / structure**
-- Class is in the default package instead of a named package.
+ - Class is in the default package instead of a named package.
 
 **Immutability / final usage**
- Fields and parameters that never change could be declared final.
+ -  Fields and parameters that never change could be declared final.
 
 **Code style / readability**
  - if statements without curly braces.
