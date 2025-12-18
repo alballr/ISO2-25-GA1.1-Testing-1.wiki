@@ -24,17 +24,10 @@ The checkstyle report states these kinds of issues in the MyDate.java
 - Immutability / final usage: Fields and parameters that never change could be declared final.
 
 - Code style / readability: 
+ - if statements without curly braces.
+ - Very short variable names (like y) that aren’t descriptive.
+ - Unnecessary parentheses in boolean expressions.
 
-// - if statements without curly braces.
+- Method design: Methods with multiple return statements instead of a single exit point.
 
-Very short variable names (like y) that aren’t descriptive.
-
-Unnecessary parentheses in boolean expressions.
-
-Method design
-
-Methods with multiple return statements instead of a single exit point.
-
-Object design / coupling
-
-A potential Law of Demeter violation (chained method calls that make the class too dependent on others).
+- Object design / coupling: A potential Law of Demeter violation (chained method calls that make the class too dependent on others).
