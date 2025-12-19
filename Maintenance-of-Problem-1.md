@@ -66,3 +66,9 @@ Priority levels:
 | LineLength                           |  Perfective   |    3     | Some lines exceed the recommended length. Breaking them improves readability in reviews and on smaller screens. |
 | ShortVariableName                    |  Perfective   |    3     | Variables like `y` are not descriptive. Renaming them improves code clarity but has no functional impact. |
 
+# 5. Task assignment to developers
+
+| **Developper** | **Task** |
+|-----------------|----------|
+|Hiba El Farissi| PMD changes|
+|Abdelmouiz kobry| checkstyle changes|
