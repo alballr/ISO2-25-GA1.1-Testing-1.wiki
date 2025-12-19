@@ -72,3 +72,72 @@ Priority levels:
 |-----------------|----------|
 |Hiba El Farissi| PMD changes|
 |Abdelmouiz kobry| checkstyle changes|
+
+<h2>6. Maintenance plan</h2>
+
+<p>Based on priority and feasibility analysis, the following maintenance plan is defined:</p>
+
+
+<h3>Phase 1 – Preventive maintenance</h3>
+- Add curly braces and standardize brace style in all conditionals.
+- Mark fields and parameters as `final` when they are not reassigned.
+- Remove hidden fields (parameters/locals that shadow attributes).
+<h3>Phase 2 – Perfective maintenance</h3>
+- Move classes to a proper named package structure.
+- Replace magic numbers with named constants.
+- Improve variable names and add basic Javadoc to key classes and methods.
+- Fix style issues (trailing spaces, tabs vs spaces, long lines).
+
+<p><strong>Possible conflicts:</strong></p>
+<ul>
+  <li>Package restructuring may conflict with parallel code changes and should be executed before other refactoring tasks.</li>
+</ul>
+
+<hr/>
+
+<h2>7. Approval and schedule</h2>
+
+<p>The proposed maintenance plan has been reviewed and approved.</p>
+<p><strong>Approval date:</strong> DD/MM/YYYY</p>
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse; width:100%;">
+  <thead>
+    <tr>
+      <th>Phase</th>
+      <th>Start date</th>
+      <th>End date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Phase 1</td>
+      <td>DD/MM/YYYY</td>
+      <td>DD/MM/YYYY</td>
+    </tr>
+    <tr>
+      <td>Phase 2</td>
+      <td>DD/MM/YYYY</td>
+      <td>DD/MM/YYYY</td>
+    </tr>
+    <tr>
+      <td>Phase 3</td>
+      <td>DD/MM/YYYY</td>
+      <td>DD/MM/YYYY</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr/>
+
+<h2>8. Conclusion</h2>
+
+<p>
+  This diagnostic report identifies critical correctness and maintainability issues within the project.
+  By applying the proposed maintenance plan, the overall software quality, reliability, and maintainability are expected to improve.
+</p>
+
+<p>
+  A follow-up analysis will be performed after implementing the approved changes to compare the initial and final system states.
+</p>
+
+
