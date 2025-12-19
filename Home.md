@@ -5,4 +5,4 @@ The Testing assignement was done by Lucía Sánchez-Chiquito Gómez and Irem Bat
 The final Testing practice using JUnit was done by Hiba EL Farissi  [Testing](https://github.com/alballr/ISO2-25-GA1.1-Testing-1/blob/hotfix/src/test/java/MyDateTest.java)
 
 
-The maintenance was done by Hiba EL Farissi [Maintenance](https://github.com/alballr/ISO2-25-GA1.1-Testing-1/wiki/Maintenance-of-Problem-1)
+The maintenance was done by Hiba EL Farissi and Abdelmouiz Kobry [Maintenance](https://github.com/alballr/ISO2-25-GA1.1-Testing-1/wiki/Maintenance-of-Problem-1)
