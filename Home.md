@@ -2,7 +2,7 @@ The implementation part of this problem was done by Alicia Villaseñor Ormeño a
 
 The Testing assignement was done by Lucía Sánchez-Chiquito Gómez and Irem Batıgün [ISO2-2025-GrupoA11-Testing-P1.pdf](https://github.com/alballr/ISO2-25-GA1.1-Testing-1/blob/main/docs/ISO2-2025-GA1.1-Testing-P1.pdf)
 
-The final Testing practice using JUnit was done by Hiba EL Farissi  [Testing](https://github.com/alballr/ISO2-25-GA1.1-Testing-1/blob/hotfix/src/test/java/MyDateTest.java)
+The final Testing practice using JUnit was done by Hiba EL Farissi  [Testing Code](https://github.com/alballr/ISO2-25-GA1.1-Testing-1/blob/hotfix/src/test/java/MyDateTest.java)
 
 
-The maintenance was done by Hiba EL Farissi and Abdelmouiz Kobry [Maintenance](https://github.com/alballr/ISO2-25-GA1.1-Testing-1/wiki/Maintenance-of-Problem-1)
+The maintenance was done by Hiba EL Farissi and Abdelmouiz Kobry [Maintenance Report](https://github.com/alballr/ISO2-25-GA1.1-Testing-1/wiki/Maintenance-of-Problem-1)
