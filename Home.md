@@ -4,5 +4,6 @@ The Testing assignement was done by Lucía Sánchez-Chiquito Gómez and Irem Bat
 
 The final Testing practice using JUnit was done by Hiba EL Farissi  [Testing Code](https://github.com/alballr/ISO2-25-GA1.1-Testing-1/blob/hotfix/src/test/java/MyDateTest.java)
 
+<img width="1306" height="345" alt="Screenshot 2025-12-19 170512" src="https://github.com/user-attachments/assets/62f0c124-d868-40aa-8627-625ffea963a6" />
 
 The maintenance was done by Hiba EL Farissi and Abdelmouiz Kobry [Maintenance Report](https://github.com/alballr/ISO2-25-GA1.1-Testing-1/wiki/Maintenance-of-Problem-1)
